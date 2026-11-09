@@ -153,7 +153,7 @@ Drone batteries are lithium polymer (LiPo) and can catch fire if damaged.
 
 - Carry them in **fire-resistant LiPo bags**.
 - Spare batteries go in **carry-on luggage** only, with the metal contacts taped or each battery in its own bag.
-- Small drone batteries (under 100 Wh) are allowed as carry-on spares. Larger batteries (100-160 Wh) are limited to **2 per person**, with the airline's approval.
+- Small drone batteries (under 100 Wh) are allowed as carry-on spares, up to **18 per person** from 1 January 2027 unless the airline approves more. Larger batteries (100-160 Wh) are limited to **2 per person**, with the airline's approval.
 - **Power banks** are treated separately, and since 2026 are limited to **2 per person** ([IATA guidance on power banks](https://www.iata.org/contentassets/90f8038b0eea42069554b2f4530f49ea/guidance-to-operators---power-banks.pdf)).
 - These rules change often, and some airlines are stricter, so get their battery policy **in writing** before you travel ([IATA guidance](https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/passenger-lithium-battery.pdf)).
 
